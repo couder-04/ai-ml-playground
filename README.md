@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="AI/ML Playground: Learn by changing things" /></p>
+
 # AI/ML Playground
 
 A Streamlit app for teaching machine learning live. Each page is a demo you can change in front of a class, from logistic regression to depth maps.
